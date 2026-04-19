@@ -1,0 +1,7 @@
+{
+  "uuid": "vtt-wayland@local",
+  "name": "VTT Wayland",
+  "description": "Top-bar control and shortcut bridge for the local vtt-app backend on GNOME Wayland.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.vtt-wayland"
+}

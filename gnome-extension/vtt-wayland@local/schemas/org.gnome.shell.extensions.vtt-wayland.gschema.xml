@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.vtt-wayland" path="/org/gnome/shell/extensions/vtt-wayland/">
+    <key name="backend-command" type="s">
+      <default>'VTTCTL_BIN'</default>
+      <summary>Backend command</summary>
+      <description>Command path or environment variable name used to resolve the vttctl executable.</description>
+    </key>
+    <key name="env-file" type="s">
+      <default>'VTT_APP_ENV_FILE'</default>
+      <summary>Environment file</summary>
+      <description>Environment variable name or absolute path for the backend env file.</description>
+    </key>
+    <key name="toggle-shortcut" type="as">
+      <default>["&lt;Super&gt;&lt;Alt&gt;v"]</default>
+      <summary>Toggle recording shortcut</summary>
+      <description>Shortcut used to start and stop recording. GNOME keybindings are toggle-based in this first version, and the default avoids GNOME's built-in input-source switcher.</description>
+    </key>
+    <key name="show-panel-label" type="b">
+      <default>true</default>
+      <summary>Show panel label</summary>
+      <description>Whether the VTT text label should remain visible in the top bar next to the icon.</description>
+    </key>
+    <key name="polish-on-stop" type="b">
+      <default>true</default>
+      <summary>Allow Cloud LLM polish on stop</summary>
+      <description>Whether the extension may let the backend send transcripts to DashScope for cloud polishing when a recording stops.</description>
+    </key>
+    <key name="deliver-on-stop" type="b">
+      <default>true</default>
+      <summary>Deliver transcript on stop</summary>
+      <description>Whether the extension should request transcript delivery when stopping a recording.</description>
+    </key>
+    <key name="status-poll-seconds" type="i">
+      <default>2</default>
+      <range min="1" max="30"/>
+      <summary>Status poll interval</summary>
+      <description>Polling interval in seconds for backend status updates.</description>
+    </key>
+  </schema>
+</schemalist>

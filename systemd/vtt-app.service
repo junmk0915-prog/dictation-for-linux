@@ -1,0 +1,16 @@
+[Unit]
+Description=Local voice-to-text backend daemon
+After=graphical-session.target
+Wants=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory={{VTT_APP_ROOT}}
+Environment=VTT_APP_ENV_FILE={{VTT_APP_ENV_FILE}}
+Environment=YDOTOOL_SOCKET=/tmp/.ydotool_socket
+ExecStart={{VTTCTL_BIN}} serve
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,2 @@
+[console_scripts]
+vttctl = vtt_app.cli:main

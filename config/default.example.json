@@ -1,0 +1,31 @@
+{
+  "socket_path": "~/.local/state/vtt-app/vtt.sock",
+  "runtime_dir": "~/.local/state/vtt-app/runtime",
+  "recording": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "format": "S16_LE",
+    "max_seconds": 120,
+    "device": "default",
+    "language": "auto"
+  },
+  "whisper": {
+    "threads": 4,
+    "translate_to_english": false,
+    "use_gpu": true,
+    "flash_attention": true
+  },
+  "dashscope": {
+    "enabled": false,
+    "api_key_env": "DASHSCOPE_API_KEY",
+    "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-plus",
+    "system_prompt": "You clean up speech-to-text output. Preserve meaning, language, names, and wording. Only fix punctuation, spacing, casing, and obvious recognition artifacts. Do not add facts.",
+    "timeout_seconds": 20
+  },
+  "injection": {
+    "clipboard_command": [],
+    "paste_command": [],
+    "auto_deliver": false
+  }
+}

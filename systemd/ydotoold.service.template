@@ -1,0 +1,14 @@
+[Unit]
+Description=ydotool daemon for Wayland input injection
+After=graphical.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/ydotoold
+ExecStartPost=/bin/sh -c 'for i in $(seq 1 50); do [ -S /tmp/.ydotool_socket ] && break; sleep 0.1; done; chown %UID%:%GID% /tmp/.ydotool_socket; chmod 0600 /tmp/.ydotool_socket'
+ExecStopPost=/bin/rm -f /tmp/.ydotool_socket
+Restart=on-failure
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

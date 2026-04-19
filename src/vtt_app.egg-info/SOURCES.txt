@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/vtt_app/__init__.py
+src/vtt_app/cli.py
+src/vtt_app/config.py
+src/vtt_app/dashscope.py
+src/vtt_app/injection.py
+src/vtt_app/ipc.py
+src/vtt_app/recording.py
+src/vtt_app/service.py
+src/vtt_app/whisper_runner.py
+src/vtt_app.egg-info/PKG-INFO
+src/vtt_app.egg-info/SOURCES.txt
+src/vtt_app.egg-info/dependency_links.txt
+src/vtt_app.egg-info/entry_points.txt
+src/vtt_app.egg-info/top_level.txt

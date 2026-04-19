@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vtt-app"
+version = "0.1.0"
+description = "Local-first voice-to-text backend for Ubuntu Wayland"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+vttctl = "vtt_app.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
